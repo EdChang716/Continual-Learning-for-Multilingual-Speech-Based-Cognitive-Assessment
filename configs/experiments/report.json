@@ -1,0 +1,14 @@
+{
+  "seeds":[1,7,123,200,248],
+  "orders":["EN-ES-ZH","ES-EN-ZH","EN-ZH-ES","ES-ZH-EN"],
+  "references":["EN","ES","ZH","joint"],
+  "architectures":["drf","encoder"],
+  "core":["seq","derpp","ranpac","weighted_ranpac"],
+  "additional_main":["lwf","dfwf","ewc","inflora","sd_lora","e2_lora","ncm","ridge","er","smart","vrex"],
+  "budgets":[5,10,15,20],
+  "budget_methods":["er","derpp","smart"],
+  "scopes":["all","lora","post"],
+  "scope_methods":["seq","derpp"],
+  "drift_readouts":["ranpac","weighted_ranpac"],
+  "policies":["stale","refreshed"]
+}

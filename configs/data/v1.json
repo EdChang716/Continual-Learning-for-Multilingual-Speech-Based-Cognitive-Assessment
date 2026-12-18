@@ -1,0 +1,134 @@
+{
+  "classes": [
+    "HC",
+    "MCI",
+    "AD"
+  ],
+  "languages": {
+    "Delaware": "EN",
+    "ADReSSo": "EN",
+    "Ivanova": "ES",
+    "Chou": "ZH"
+  },
+  "tasks": {
+    "Delaware": [
+      "picture_description_cookie_theft"
+    ],
+    "ADReSSo": [
+      "cookie_theft"
+    ],
+    "Ivanova": [
+      "sentence_reading"
+    ],
+    "Chou": [
+      "picture_description_daddy",
+      "picture_description_market",
+      "picture_description_park"
+    ]
+  },
+  "excluded_delaware": [
+    "picture_description_cat_rescue",
+    "picture_description_go_and_come",
+    "story_recall_cinderella",
+    "procedural_discourse_sandwich"
+  ],
+  "shape": [
+    80,
+    3000
+  ],
+  "manifest": {
+    "train": {
+      "segments": 2553,
+      "sha256": "6fa9822b44de1f2710c67314af2593588c205295da4efac086eece5ed2e5bcb7",
+      "cohorts": {
+        "Delaware": [
+          53,
+          41,
+          0,
+          175
+        ],
+        "ADReSSo": [
+          59,
+          0,
+          65,
+          281
+        ],
+        "Ivanova": [
+          116,
+          52,
+          45,
+          364
+        ],
+        "Chou": [
+          24,
+          27,
+          0,
+          340
+        ]
+      },
+      "content_sha256": "eece168694c7b4df72f6de9ee3170f1f72bbc6be66c8650a1ff87f301455c04b"
+    },
+    "validation": {
+      "segments": 831,
+      "sha256": "2f09779f30c5595a2342ab425b7364c573dfb32130e7a3dbf8d988bd1fcaedde",
+      "cohorts": {
+        "Delaware": [
+          17,
+          13,
+          0,
+          62
+        ],
+        "ADReSSo": [
+          20,
+          0,
+          22,
+          106
+        ],
+        "Ivanova": [
+          39,
+          17,
+          15,
+          118
+        ],
+        "Chou": [
+          8,
+          9,
+          0,
+          102
+        ]
+      },
+      "content_sha256": "58ed75abdeee9ee178fd5649e3d391de73a6eff44decb4086e30373a864c7b90"
+    },
+    "test": {
+      "segments": 969,
+      "sha256": "95329d4297d4f021df829457f3b8ca377d2aa9537b99d5d3f17f03e3d04373eb",
+      "cohorts": {
+        "Delaware": [
+          17,
+          13,
+          0,
+          69
+        ],
+        "ADReSSo": [
+          36,
+          0,
+          35,
+          155
+        ],
+        "Ivanova": [
+          40,
+          18,
+          14,
+          125
+        ],
+        "Chou": [
+          8,
+          11,
+          0,
+          117
+        ]
+      },
+      "content_sha256": "de3650e8071c932c719dea42a932f877ea2c2cdb89f12d6ec441536934702227"
+    }
+  }
+}

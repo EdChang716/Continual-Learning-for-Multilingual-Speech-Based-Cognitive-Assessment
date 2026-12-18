@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools==80.9.0", "wheel==0.45.1"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "speechci-continual-learning"
+version = "0.1.0"
+requires-python = ">=3.11,<3.13"
+description = "Multilingual speech continual learning with Whisper-DRF"
+readme = "README.md"
+dependencies = [
+  "torch==2.8.0", "transformers==4.55.4", "peft==0.17.1",
+  "numpy==2.2.6", "pandas==2.3.2", "scipy==1.15.3",
+  "scikit-learn==1.7.1", "matplotlib==3.10.5",
+]
+
+[project.optional-dependencies]
+test = ["pytest==8.4.1"]
+
+[project.scripts]
+speechci = "speechci.cli:main"
+
+[tool.setuptools]
+package-dir = {"" = "src", "speechci.configs" = "configs"}
+packages = ["speechci", "speechci.data", "speechci.models", "speechci.training", "speechci.methods", "speechci.evaluation", "speechci.reporting", "speechci.configs"]
+
+[tool.setuptools.package-data]
+"speechci.configs" = ["*/*.json"]
+
+[tool.ruff]
+line-length = 100

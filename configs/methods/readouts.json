@@ -1,0 +1,7 @@
+{
+  "ncm":{"weighting":"equal_stage"},
+  "ridge":{"weighting":"equal_stage","penalty":0.01},
+  "ranpac":{"width":8192,"penalty":10000,"weighting":"unit"},
+  "weighted_ranpac":{"width":10000,"penalty":100000,"weighting":"hierarchy"},
+  "matched_ranpac":{"width":10000,"penalty":100000,"weighting":"unit"}
+}

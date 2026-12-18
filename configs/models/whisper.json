@@ -1,0 +1,13 @@
+{
+  "checkpoint":"openai/whisper-medium",
+  "revision":"abdf7c39ab9d0397620ccaea8974cc764cd0953e",
+  "prompt":"CI classification ",
+  "common":{"hidden":128,"dropout":0.1,"heads":4,"lora_dropout":0.05,"rank":16,"alpha":32,"top":10,"mix":6,"outputs":3},
+  "sources":{
+    "EN":{},
+    "ES":{"mix":10},
+    "ZH":{"mix":10,"top":6,"rank":32,"alpha":64,"outputs":2},
+    "joint":{}
+  },
+  "tiny":{"hidden":12,"rank":2,"alpha":4,"top":2,"mix":2}
+}

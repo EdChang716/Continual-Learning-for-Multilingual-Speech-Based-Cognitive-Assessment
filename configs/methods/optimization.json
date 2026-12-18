@@ -1,0 +1,102 @@
+{
+  "defaults": {
+    "lr": 0.0001,
+    "weight_decay": 0.01,
+    "step": 2,
+    "gamma": 0.1,
+    "batch": 2,
+    "micro": 2,
+    "eval_batch": 2,
+    "epochs": 10,
+    "patience": 3,
+    "min_epochs": 5,
+    "loss": "weighted_ce",
+    "validation": "participant"
+  },
+  "source": {
+    "EN": {},
+    "ES": {
+      "lr": 5e-05,
+      "weight_decay": 0.001
+    },
+    "ZH": {
+      "lr": 5e-05,
+      "weight_decay": 0.001,
+      "step": 3,
+      "epochs": 7,
+      "patience": 0,
+      "loss": "focal",
+      "focal_gamma": 2,
+      "validation": "segment"
+    },
+    "joint": {}
+  },
+  "seq": {},
+  "lwf": {
+    "lr": 9.153551123943491e-06,
+    "kd_weight": 0.26388180076563345,
+    "temperature": 2
+  },
+  "dfwf": {
+    "lr": 2.6681953320271348e-05,
+    "kd_weight": 0.4053572880222745,
+    "feature_weight": 7.374086167227953,
+    "temperature": 2
+  },
+  "ewc": {
+    "lr": 8.091342846117648e-06,
+    "ewc_lambda": 7904.822570669194,
+    "fisher_gamma": 0.9
+  },
+  "inflora": {
+    "lr": 5.5638169023369945e-05,
+    "subspace_lamb": 0.9763364714494616,
+    "rank": 30,
+    "loss": "ce",
+    "batch": 3,
+    "micro": 1
+  },
+  "sd_lora": {
+    "lr": 7.269989078442534e-06,
+    "rank": 16,
+    "loss": "ce",
+    "batch": 3,
+    "micro": 1
+  },
+  "e2_lora": {
+    "lr": 5.204058121316039e-06,
+    "kd_weight": 0.45414403031270284,
+    "ca_lr": 0.016729714728558887,
+    "init_threshold": 0.999,
+    "head_lr_ratio": 5,
+    "loss": "ce_kd",
+    "batch": 3,
+    "micro": 1
+  },
+  "er": {
+    "lr": 1.5741609181448735e-05,
+    "replay_ce_weight": 0.7525521892463037,
+    "batch": 3
+  },
+  "derpp": {
+    "lr": 2.952616558586143e-05,
+    "replay_ce_weight": 0.762724222601884,
+    "logit_l2_weight": 0.3363768999924411,
+    "batch": 3
+  },
+  "smart": {
+    "lr": 2.6863647449202128e-05,
+    "loss": "ce",
+    "smart_gamma": 0.9467685862873171,
+    "delta_rho": 1.1179984898909545,
+    "batch": 3
+  },
+  "vrex": {
+    "lr": 0.0001,
+    "risk_lambda": 10,
+    "alignment_beta": 1,
+    "anneal_updates": 100,
+    "batch": 3,
+    "loss": "vrex"
+  }
+}
